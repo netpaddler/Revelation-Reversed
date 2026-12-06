@@ -15,7 +15,7 @@ Pete:
 
 Claude:
 
-- Generate four style tests of scene 4 (the candlesticks and the light): painterly, stained glass, woodcut, and illuminated manuscript. Pete picks one, and it becomes the art guide.
+- Generate four style tests of scene 4 (the Son of man among the candlesticks): painterly, stained glass, woodcut, and illuminated manuscript. Pete picks one, and it sets both the art guide and Christ's character design.
 
 Done when the art style is picked and both accounts exist.
 
@@ -46,7 +46,7 @@ Build the data and the checks before writing chapter content, so the rules in sp
   - an edge or claim has no source
   - a node id does not resolve
   - text contains a dash used as punctuation
-  - an image is flagged as depicting Christ's figure
+  - an image or line has not been approved by Pete
 
 Done when the validator passes on a sample scene and fails on a planted error of each kind.
 
@@ -97,7 +97,7 @@ Before the version 1 store release, after chapter 22:
 
 - iPhone build from the same codebase, with sign-in and sync added at that point.
 - Mac through the web build.
-- The second book (Daniel, Ezekiel, or Isaiah), after settling how Christ is shown in Old Testament scenes.
+- The second book (Daniel, Ezekiel, or Isaiah), after settling how to treat Old Testament appearances that may be Christ (spec section 11).
 
 ## First three steps
 

@@ -25,7 +25,7 @@ Every feature and every piece of content must pass these.
 
 **2.3 The KJV is the text.** Scripture is shown in the KJV. Narration may use modern English, but every label, tappable object name, and highlighted word follows the KJV wording, because highlights must match the text on screen. The lampstands are "candlesticks," the bronze is "fine brass," the keys are "the keys of hell and of death," and the city is "Pergamos."
 
-**2.4 Christ is shown by symbol, never by figure.** Following Westminster Larger Catechism 109 on the second commandment, the app does not draw Christ's face or human form, including hands. He is shown through the things the text itself names: light "as the sun shineth in his strength," the seven stars, the seven candlesticks, the twoedged sword, the keys. Other figures (John, the elders, angels) may be drawn. How to show the Lamb of chapter 5 is decided before chapter 5 (see section 11).
+**2.4 Christ is drawn from the text.** Christ may be shown as a figure. His appearance comes from what Scripture says and nothing more. Where the text describes him in symbols, as in Revelation 1, the art paints them as symbol rather than literal anatomy: the sword proceeds from his mouth as a sign, not a blade. One reverent character design carries across every chapter. Where the text shows him as the Lamb, he is drawn as the Lamb.
 
 **2.5 Disputed passages are labeled, not settled.** The app follows the same rule as Scarlet Thread. Where faithful Reformed readers differ, the scene labels the reading "Interpretation," describes the main Reformed views, and does not choose. Revelation 20 is the main case. The book's structure is presented through the recapitulation reading of Durham and Hendriksen (the visions retell the same age from different angles), labeled as an interpretation.
 
@@ -140,13 +140,13 @@ The feel is reverent, cinematic, and calm, like a dark chapel with good light. T
 1. **The blessing (1:1 to 3).** The revelation passes from God to Christ to the angel to John to the churches. "Blessed is he that readeth, and they that hear the words of this prophecy." Image: a scroll passed down a chain of light.
 2. **Grace from the Triune God (1:4 to 8).** Grace from him "which is, and which was, and which is to come," from the seven Spirits before his throne, and from Jesus Christ "the faithful witness." "Behold, he cometh with clouds." "I am Alpha and Omega." Image: clouds breaking open over seven cities.
 3. **John on Patmos (1:9 to 11).** John, "your brother, and companion in tribulation," is on Patmos "for the word of God." "I was in the Spirit on the Lord's day, and heard behind me a great voice, as of a trumpet." Image: a lone figure on a rocky island at dawn.
-4. **One like unto the Son of man (1:12 to 16).** Seven golden candlesticks. Hair "white like wool," eyes "as a flame of fire," feet "like unto fine brass," a voice "as the sound of many waters," seven stars, a "sharp twoedged sword," a countenance "as the sun shineth in his strength." Image: per rule 2.4, no figure. The seven candlesticks in a ring, blazing light at the center, the seven stars and the sword shown as symbols within it.
-5. **"Fear not" (1:17 to 18).** John falls "as dead." "Fear not; I am the first and the last: I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death." Image: John fallen before the light, the keys in view.
+4. **One like unto the Son of man (1:12 to 16).** Seven golden candlesticks. Hair "white like wool," eyes "as a flame of fire," feet "like unto fine brass," a voice "as the sound of many waters," seven stars, a "sharp twoedged sword," a countenance "as the sun shineth in his strength." Image: the radiant Son of man in the midst of the candlesticks, the seven stars in his right hand, painted as symbol rather than literal anatomy (rule 2.4).
+5. **"Fear not" (1:17 to 18).** John falls "as dead." "Fear not; I am the first and the last: I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death." Image: Christ's right hand laid on the fallen John, the keys in view.
 6. **The mystery explained (1:19 to 20).** "The seven stars are the angels of the seven churches: and the seven candlesticks which thou sawest are the seven churches." Image: stars and candlesticks resolving into a map of the seven cities.
 
 ### 7.2 Lenses
 
-- **People:** Christ (by symbol), John, the seven Spirits, the angels of the churches.
+- **People:** Christ, John, the seven Spirits, the angels of the churches.
 - **Places:** Patmos, Ephesus, Smyrna, Pergamos, Thyatira, Sardis, Philadelphia, Laodicea.
 - **Time:** about AD 95 under Domitian. In the book's structure, the prologue and opening vision.
 
@@ -208,11 +208,10 @@ When a later book ships, earlier books gain connections. Revelation 1's scene 4 
 
 ## 11. Open questions
 
-1. Art style. Pete picks from a few chapter 1 test images.
-2. The Lamb. How to draw the Lamb in chapters 4 and 5 under rule 2.4. Decide before chapter 4.
-3. Christ in Old Testament books. Settle before the second book, consistent with rule 2.4.
-4. Godfrey. Name the exact work the structure leans on.
-5. Price and trial length (30 or 60 days).
-6. Future books. Included in the one-time license, or sold separately.
-7. Store identity. theTocque or a separate studio name.
-8. ESV. Whether and when theTocque applies for a Crossway commercial license.
+1. Art style and Christ's character design. Pete picks from a few chapter 1 test images.
+2. Christ in Old Testament books. Whether to draw appearances such as the Angel of the LORD or the fourth man in the fire as Christ, since the text does not name him there (rule 2.5). Settle before the second book.
+3. Godfrey. Name the exact work the structure leans on.
+4. Price and trial length (30 or 60 days).
+5. Future books. Included in the one-time license, or sold separately.
+6. Store identity. theTocque or a separate studio name.
+7. ESV. Whether and when theTocque applies for a Crossway commercial license.
