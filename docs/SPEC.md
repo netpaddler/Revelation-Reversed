@@ -177,7 +177,7 @@ Every chapter runs the same loop:
 1. Pete studies the chapter.
 2. Scenes, lenses, tappables, and edges are drafted from the text and the sources.
 3. Pete reviews and corrects them.
-4. The chapter ships to Pete's phone through Google Play internal testing.
+4. The chapter ships to Pete's phone as an over-the-air update.
 5. A short review: what worked, what felt thin, what he wished he could tap. The template is updated before the next chapter starts.
 
 Planned order after chapter 1: chapter 2 (Ephesus, Smyrna, Pergamos, Thyatira), chapter 3 (Sardis, Philadelphia, Laodicea), then the throne room of chapters 4 and 5, and on through chapter 22. Pete's pace sets the build pace. There is no fixed schedule.
