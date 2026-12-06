@@ -1,5 +1,8 @@
 # Revelation in Reverse
 
-Reformed, story-first Bible study app. Starts with the book of Revelation and grows one chapter at a time.
+Code and content for Revelation Reversed, a Reformed, story-first Bible study app for Android. It starts with the book of Revelation and grows one chapter at a time.
 
-Spec: [docs/SPEC.md](docs/SPEC.md) (pulled from Notion, Faith & Formation, Revision 3, Dec 6, 2026).
+- [docs/SPEC.md](docs/SPEC.md): app spec, Revision 4.
+- [docs/PLAN.md](docs/PLAN.md): build plan.
+
+The graph builds on [Scarlet Thread](https://github.com/netpaddler/Scarlett-thread).
