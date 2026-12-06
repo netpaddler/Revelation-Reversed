@@ -8,7 +8,6 @@ The plan runs in six phases. Phases 1 to 5 produce milestone 1, Revelation chapt
 
 Pete:
 
-- Open a Google Play developer account (one-time $25 fee). Decide whether it is under theTocque or a studio name.
 - Open an Expo account for builds and over-the-air updates.
 - Turn on developer options and USB debugging on the S24 Ultra.
 - Name the Godfrey work the book's structure leans on.
@@ -17,7 +16,7 @@ Claude:
 
 - Generate four style tests of scene 4 (the Son of man among the candlesticks): painterly, stained glass, woodcut, and illuminated manuscript. Pete picks one, and it sets both the art guide and Christ's character design.
 
-Done when the art style is picked and both accounts exist.
+Done when the art style is picked and the Expo account exists. The Play account is not needed until Phase 6.
 
 ## Phase 1. App skeleton
 
@@ -85,12 +84,17 @@ Done when spec section 7.5 is met on Pete's phone.
 
 Each chapter runs the loop in spec section 8. Chapter content ships to Pete's phone over the air without a new store build. Each chapter's new scene nodes and edges go back to Scarlet Thread as a pull request.
 
+A few months before chapter 22, once the Tocque Media DBA is filed:
+
+- Get a D-U-N-S number for the LLC (free from Dun & Bradstreet, can take a few weeks).
+- Open a Google Play developer account as an organization (one-time $25 fee), with Tocque Media as the developer name. Allow time for Google's verification.
+
 Before the version 1 store release, after chapter 22:
 
 - One-time in-app purchase through Google Play Billing and the local trial timer.
 - Store listing: screenshots and a short video of the feed, a tappable, and the graph.
 - Licensing check: commercial rights for art and narration, KJV terms if listing in the UK.
-- Settle price, trial length, and store identity (spec section 11).
+- Settle price and trial length (spec section 11).
 - Closed testing with a small group (family, Faith Presbyterian), then production.
 
 ## After version 1
@@ -101,6 +105,6 @@ Before the version 1 store release, after chapter 22:
 
 ## First three steps
 
-1. Pete opens the Google Play and Expo accounts.
+1. Pete opens a free Expo account.
 2. Claude generates the four style tests for scene 4.
 3. Claude scaffolds the Expo project (Phase 1) in this repo.

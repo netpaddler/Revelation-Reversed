@@ -197,13 +197,13 @@ When a later book ships, earlier books gain connections. Revelation 1's scene 4 
 ## 10. Business and licensing
 
 - **Model:** free download, full app unlocked for a trial period from first launch, then a one-time in-app purchase unlocks it for good. No subscriptions, no ads. Google Play trials only cover subscriptions, so the app tracks the trial itself. Progress and notes carry over after purchase. An expired reader can still open the app and see their progress, with a quiet prompt to unlock.
-- **Store:** Google Play first, with a Google Play developer account. Apple later on the same model.
+- **Store:** Google Play first, under an organization developer account for Tocque Media, the DBA of Pete's LLC. Apple later on the same model.
 - **Discovery:** store search and featuring, Google Play ads aimed at Bible study readers, and a push with each new book.
 - **Licensing:**
   - The KJV is public domain in the United States. In the United Kingdom it is under Crown patent, so check the terms before listing there.
   - Durham, Henry, Poole, Calvin, and Hodge are public domain.
   - The Westminster Standards are public domain. A particular modern edition may not be (section 5.2).
-  - The ESV needs a Crossway commercial license, which Crossway grants only to organizations. It is a possible later upgrade through theTocque.
+  - The ESV needs a Crossway commercial license, which Crossway grants only to organizations. It is a possible later upgrade, with the license held by the LLC.
   - Scene art and ElevenLabs narration need commercial-use rights.
 
 ## 11. Open questions
@@ -213,5 +213,4 @@ When a later book ships, earlier books gain connections. Revelation 1's scene 4 
 3. Godfrey. Name the exact work the structure leans on.
 4. Price and trial length (30 or 60 days).
 5. Future books. Included in the one-time license, or sold separately.
-6. Store identity. theTocque or a separate studio name.
-7. ESV. Whether and when theTocque applies for a Crossway commercial license.
+6. ESV. Whether and when the LLC applies for a Crossway commercial license.
