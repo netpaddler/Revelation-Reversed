@@ -127,7 +127,10 @@ New scene nodes and edges flow back into Scarlet Thread, so each chapter Pete st
 
 The feel is reverent, cinematic, and calm, like a dark chapel with good light. These are starting values, tuned on the S24 Ultra.
 
-- **Color.** Background warm black `#0E0D0B`. Text parchment `#EDE6D6`. Secondary text `#A89F8C`. Gold `#C9A24A` for the Scripture button, verse numbers, and tappable glow. Scarlet `#8E1B1B` for graph lines and the thread motif, shared with Scarlet Thread. All text meets WCAG AA contrast.
+- **Light and dark.** The app follows the phone's setting. A choice in Settings can force Light or Dark. Story scenes stay dark in both modes, like a theater. Light mode applies to the reading surfaces: Scripture, commentary, notes, lenses, and settings.
+- **Color, dark.** Background warm black `#0E0D0B`. Text parchment `#EDE6D6`. Secondary text `#A89F8C`. Gold `#C9A24A` for the Scripture button, verse numbers, and tappable glow. Scarlet `#B8403A` for graph lines and the thread motif.
+- **Color, light.** Background warm paper `#F6F1E7`. Text ink `#1F1B16`. Secondary text `#5C5447`. Gold `#7A5C14`. Scarlet `#8E1B1B`, the color Scarlet Thread uses.
+- **Contrast.** All text meets WCAG AA on its background, and graph lines meet 3:1. That is why dark mode uses a brighter scarlet: `#8E1B1B` is only 2.15:1 on the dark background.
 - **Type.** Source Serif 4 for narration and Scripture, shared with Scarlet Thread under the SIL Open Font License. Narration 22 on 32. Scripture 19 on 30 with verse numbers small and gold. Interface in the system sans (Roboto on Android) at 15.
 - **Art.** One illustrated style for the whole book, painterly or stained-glass inspired, never photorealistic. Recurring figures (John, the elders, the angels) keep one design across chapters. Masters are made at 1440 by 3120 for the S24 Ultra's screen and shipped as WebP.
 - **Motion.** Scene snap about 280 milliseconds, ease-out. Parallax drift no more than 24 pixels. Tappable pulse once, about 2 seconds. Overlays slide up from the bottom and dismiss with a swipe down. A reduce-motion setting turns all of it off.

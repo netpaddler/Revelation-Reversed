@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "revelationreversed",
-    "userInterfaceStyle": "dark",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
       "bundleIdentifier": "com.tocquemedia.revelationreversed"
@@ -22,7 +22,7 @@
       "package": "com.tocquemedia.revelationreversed"
     },
     "web": {
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -30,16 +30,19 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#0E0D0B",
+          "backgroundColor": "#F6F1E7",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 76,
+          "dark": {
+            "backgroundColor": "#0E0D0B"
+          }
         }
-      ]
+      ],
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    },
-    "backgroundColor": "#0E0D0B"
+    }
   }
 }
